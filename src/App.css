@@ -1,0 +1,34 @@
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.red {
+  background-color: yellow;
+ 
+}
+.green {
+  background-color: rgb(232, 137, 36);
+
+}
+
+.blue {
+
+
+  background-color: blue;
+  
+ 
+}
+
+.flex{
+  width: 100px;
+  display: flex;
+  gap: 10px;
+  
+}
